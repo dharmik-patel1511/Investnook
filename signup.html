@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://kit.fontawesome.com/f17af4fc0d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="login.css" />
+    <title>Sign up</title>
+    <style>
+
+      *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    scroll-behavior: smooth;
+    background-color: #1e1e1e;
+    color: rgb(255, 255, 255);
+    font-family: 'Poppins', sans-serif;
+    margin-top: 90px;
+}
+.logo{
+    height: 50px;
+    width: auto;
+    padding-left: 10px;
+}
+.G-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.Acc-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    margin: 10px;
+    color: white;
+    border: 3px solid white;
+    background-color: #212121;
+    border-radius: 8px;
+    padding: 10px;
+    outline: white;
+    font-weight: 500;
+}
+.btn:hover{
+    color: #212121;
+    background-color: white;
+    font-weight: 600;
+}
+span{
+    color:white;
+}
+
+
+    </style>
+  </head>
+  <body>
+    <div class="perent">
+
+        <div class="Acc-btn">
+          <!-- <button class="btn" style="display:">LOGIN</button> -->
+          <!-- <button class="btn" style="display:">SIGNUP</button> -->
+        </div>
+      </nav>
+      <main>
+        <div class="main-div">
+          <div class="container">
+            <div class="heading">
+              <center><span class="headtext"> Create Account </span></center>
+            </div>
+            <div>
+              <form action="signup.php" method="post">
+                <i class="fa-solid fa-user fa-xl"></i>
+                <label for="Name" class="lbl">Name</label>
+                <br />
+                <input type="text" name="name" id="name" placeholder="Enter Name" required/>
+                <br />
+                <i class="fa-solid fa-envelope fa-xl"></i>
+                <label for="email" class="lbl">Email</label>
+                <br />
+                <input type="email" name="email" id="email" placeholder="Enter Email" required/>
+                <br />
+                <i class="fa-solid fa-key fa-xl"></i>
+
+                <label for="password" class="lbl">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter password" pattern="(?=.[!@#$%^&]).{8,}" title="Password must be at least 8 characters long and contain at least one special character" required/>
+                <br>
+                <label for="user-type" class="lbl">Select User type </label>
+                <select name="type" id="user-type">
+                  <option value="investor" style="color: black" >Investor</option>
+                  <option value="small-business" style="color: black" selected>Small Business</option>
+                  <option value="other" style="color: black" >Other</option>
+                </select>
+               <span class="rtext">Already have an Account?<a id="rtxt" href="login.html" class="green">Login</a></Span>
+                <center>
+                  <input type="submit" name="LOIGN" class="button" class="lbl" value="Signup"/>
+                </center>
+              </form>
+              <!-- <center style="margin: 10px;">
+                <p>Or Signup Using</p>
+                <br>
+              <span class="fa-brands fa-google fa-2xl" id="slogo"></span>
+              <span class="fa-brands fa-facebook fa-2xl" id="'slogo"></span>
+              </center> -->
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

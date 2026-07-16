@@ -1,0 +1,12 @@
+/* Apply a circular shape to the image */
+.circular-image {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* Style the image (optional) */
+.circular-image img {
+    width: 100%; /* Ensure the image covers the circular container */
+    height: auto; /* Maintain the aspect ratio */
+    display: block; /* Remove any default inline spacing */
+}

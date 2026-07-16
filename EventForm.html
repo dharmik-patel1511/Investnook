@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="pf.css" />
+    <title>Document</title>
+    <style>
+        body {
+            background-color: black;
+            overflow-x: hidden;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .bg p {
+            color: beige;
+            font-size: 35px;
+            position: absolute;
+            left: 80px;
+            top: 40px;
+        }
+        .bg2 {
+            overflow-y: hidden;
+            overflow-x: hidden;
+            width: 1300px;
+            height: 600px;
+            background-color: beige;
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 100px;
+            bottom: 0;
+            margin: auto;
+            max-width: 100%;
+            border-radius: 20px;
+        }
+        .ul {
+            height: 1px;
+            width: 140px;
+            background-color: black;
+            position: relative;
+            left: 39px;
+            top: 48px;
+        }
+        .t1 {
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+            position: relative;
+            left: 30px;
+        }
+        .st1 {
+            position: relative;
+            left: 40px;
+            top: 10px;
+            color: black;
+        }
+        .stt {
+            width: 150px;
+            height: 30px;
+            position: relative;
+            left: 40px;
+            border-radius: 5px;
+            border: 1px solid black;
+            background-color: beige;
+            color: black;
+            font-size: 1em;
+        }
+        .st2 {
+            position: relative;
+            left: 250px;
+            bottom: 73px;
+            color: black;
+        }
+        .stt2 {
+            width: 150px;
+            height: 30px;
+            position: relative;
+            left: 250px;
+            bottom: 83px;
+            border-radius: 5px;
+            border: black solid 1px;
+            background-color: beige;
+            color: black;
+            font-size: 1em;
+        }
+        .st3 {
+            position: relative;
+            left: 40px;
+            top: -60px;
+            color: black;
+        }
+        .stt3 {
+            width: 360px;
+            height: 30px;
+            position: relative;
+            left: 40px;
+            top: -70px;
+            border-radius: 5px;
+            border: 1px solid black;
+            background-color: beige;
+            color: black;
+            font-size: 1em;
+        }
+        header {
+            background-color: #000;
+            padding: 20px 0;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo a {
+            text-decoration: none;
+            color: beige;
+            font-size: 30px;
+            position: relative;
+            left: 20px;
+        }
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+            position: relative;
+            right: 390px;
+        }
+        nav li {
+            margin: 10px 13px;
+        }
+        nav a {
+            text-decoration: none;
+            color: beige;
+            font-size: 18px;
+        }
+        .button-28 {
+        appearance: none;
+        background-color: transparent;
+        border: 2px solid black;
+        border-radius: 18px;
+        box-sizing: border-box;
+        color: black;
+        cursor: pointer;
+        display: inline-block;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: normal;
+        margin: 0;
+        outline: none;
+        text-align: center;
+        text-decoration: none;
+        transition: all 300ms cubic-bezier(0.23, 1, 0.32, 1);
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: manipulation;
+        width: 100px;
+        height: 50px;
+        will-change: transform;
+        position: relative;
+        top: 580px;
+        left: 1200px;
+      }
+
+      .button-28:disabled {
+        pointer-events: none;
+      }
+
+      .button-28:hover {
+        color: beige;
+        background-color: black;
+        box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+        transform: translateY(-2px);
+      }
+
+      .button-28:active {
+        box-shadow: none;
+        transform: translateY(0);
+      }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">
+        <a href="#" style="font-size: 30px; color: beige;">INVE$TNOOK</a>
+    </div>
+    <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    <nav>
+        <ul class="menu">
+            <li><a href="Home.php">Home</a></li>
+            <li><a href="investor_retrive.php">Investor Panel</a></li>
+            <li><a href="Product_retrive.php">Products</a></li>
+            <li><a href="Events.php">Events</a></li>
+            <li><a href="Learn.php">Learn</a></li>
+            <li><a href="login.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="logout.php">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+<div class="bg">
+    <p style="margin-top: 50px;">Event Form</p>
+</div>
+<form method="get" action="Submithandle.php">
+    <div class="bg2">
+        <div class="bg3">
+            <div class="ul"></div>
+            <p class="t1">Event Details</p>
+            <div class="bgd">
+                <p class="st1">Enter Event No</p>
+                <input class="stt" type="number" name="a1" required />
+                <p class="st2">Enter Event Logo</p>
+                <input class="stt2" type="file" name="e1" required />
+                <p class="st3">Enter Event Name</p>
+                <input class="stt3" type="text" name="a" required />
+                <p class="st3">Enter Category</p>
+                <select class="stt3" name="a2">
+                    <option value="Investor">Investor</option>
+                    <option value="Small Business">Small Business</option>
+                </select>
+                <p class="st3">Enter Business/Investor Name</p>
+                <input class="stt3" type="text" name="b" required />
+                <p class="st3">Enter Meeting-Platform</p>
+                <input class="stt3" type="text" name="c" required />
+                <p class="st3">Enter Meeting-Id</p>
+                <input class="stt3" type="text" name="d" required />
+            </div>
+        </div>
+    </div>
+    <button class="button-28" role="button">Submit</button>
+</form>
+</body>
+</html>

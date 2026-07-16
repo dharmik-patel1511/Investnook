@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InvestNook - Investor</title>
+  <link rel="stylesheet" href="form.css" />
+  <style>
+    body {
+      background-color: black;
+      overflow-x: hidden;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .bg p {
+      color: beige;
+      font-size: 35px;
+      position: absolute;
+      left: 80px;
+      top: 40px;
+    }
+    .bg2 {
+      overflow-y: hidden;
+      overflow-x: hidden;
+      width: 1300px;
+      height: 600px;
+      background-color: beige;
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100px;
+      bottom: 0;
+      margin: auto;
+      max-width: 100%;
+      border-radius: 20px;
+    }
+    .ul {
+      height: 1px;
+      width: 120px;
+      background-color: black;
+      position: relative;
+      left: 67px;
+      top: 48px;
+    }
+    .t1 {
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+      position: relative;
+      left: 60px;
+    }
+    .st1 {
+      position: relative;
+      left: 42px;
+      top: 13px;
+      color: black;
+    }
+    .stt {
+      width: 300px;
+      height: 30px;
+      position: relative;
+      left: 40px;
+      border-radius: 5px;
+      border: 1px solid black;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .st2 {
+      position: relative;
+      left: 42px;
+      bottom: -8px;
+      color: black;
+    }
+    .stt2 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 42px;
+      bottom: 3px;
+      border-radius: 5px;
+      border: black solid 1px;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .st3 {
+      position: relative;
+      left: 42px;
+      top: 1px;
+      color: black;
+    }
+    .stt3 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 42px;
+      top: -10px;
+      border-radius: 5px;
+      border: 1px solid black;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .st4 {
+      position: relative;
+      left: 42px;
+      top: 1px;
+      color: black;
+    }
+    .stt4 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 42px;
+      top: -10px;
+      border-radius: 5px;
+      border: 1px solid black;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .st5 {
+      position: relative;
+      left: 580px;
+      top: -375px;
+      color: black;
+    }
+    .stt5 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 580px;
+      top: -385px;
+      border-radius: 5px;
+      border: 1px solid black;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .st6 {
+      position: relative;
+      left: 580px;
+      top: -375px;
+      color: black;
+    }
+    .stt6 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 580px;
+      top: -385px;
+      border-radius: 5px;
+      border: 1px solid black;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .ul2 {
+      height: 1px;
+      width: 115px;
+      background-color: black;
+      position: relative;
+      left: 595px;
+      top: -335.5px;
+    }
+    .st22 {
+      position: relative;
+      left: 40px;
+      top: 15px;
+      color: black;
+    }
+    .stt22 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 40px;
+      top: 5px;
+      border-radius: 5px;
+      border: black solid 1px;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .t2 {
+      position: relative;
+      bottom: 385px;
+      left: 585px;
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .ul3 {
+      height: 1px;
+      width: 115px;
+      background-color: black;
+      position: relative;
+      left: 1130px;
+      top: -640px;
+    }
+    .t3 {
+      position: relative;
+      top: -690px;
+      left: 1110px;
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .st7 {
+      position: relative;
+      left: 580px;
+      top: -375px;
+      color: black;
+    }
+    .stt7 {
+      width: 150px;
+      height: 30px;
+      position: relative;
+      left: 580px;
+      top: -385px;
+      border-radius: 5px;
+      border: 1px solid black;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+    }
+    .st8 {
+      position: relative;
+      left: 1100px;
+      bottom: 677px;
+      color: black;
+    }
+    .stt8 {
+      width: 170px;
+      height: 30px;
+      position: relative;
+      border-radius: 5px;
+      border: black solid 1px;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+      left: 1100px;
+      bottom: 687px;
+    }
+    .st9 {
+      position: relative;
+      left: 1100px;
+      bottom: 677px;
+      color: black;
+    }
+    .stt9 {
+      width: 170px;
+      height: 30px;
+      position: relative;
+      border-radius: 5px;
+      border: black solid 1px;
+      background-color: beige;
+      color: black;
+      font-size: 1em;
+      left: 1100px;
+      bottom: 687px;
+    }
+    .button-28 {
+      appearance: none;
+      background-color: transparent;
+      border: 2px solid black;
+      border-radius: 18px;
+      box-sizing: border-box;
+      color: black;
+      cursor: pointer;
+      display: inline-block;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: normal;
+      margin: 0;
+      outline: none;
+      text-align: center;
+      text-decoration: none;
+      transition: all 300ms cubic-bezier(0.23, 1, 0.32, 1);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+      width: 100px;
+      height: 50px;
+      will-change: transform;
+      position: relative;
+      top: 500px; /* Adjusted position */
+      left: 1200px; /* Adjusted position */
+    }
+
+    .button-28:disabled {
+      pointer-events: none;
+    }
+
+    .button-28:hover {
+      color: beige;
+      background-color: black;
+      box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+      transform: translateY(-2px);
+    }
+
+    .button-28:active {
+      box-shadow: none;
+      transform: translateY(0);
+    }
+    header {
+          background-color: #000;
+          padding: 20px 0;
+          color: white;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+      }
+
+      .logo a {
+          text-decoration: none;
+          color: beige;
+          font-size: 30px;
+          position: relative;
+          left: 20px;
+      }
+
+      .menu-toggle {
+          display: none;
+          cursor: pointer;
+          position: absolute;
+          top: 10px;
+          right: 10px;
+      }
+
+      nav ul {
+          list-style: none;
+          display: flex;
+          margin: 0;
+          padding: 0;
+          position: relative;
+          right: 390px;
+      }
+
+      nav li {
+          margin: 10px 13px;
+      }
+
+      nav a {
+          text-decoration: none;
+          color: beige;
+          font-size: 18px;
+      }
+  </style>
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <a href="#" style="font-size: 30px; color: beige;">INVE$TNOOK</a>
+    </div>
+    <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    <nav>
+        <ul class="menu">
+            <li><a href="Home.php">Home</a></li>
+            <li><a href="investor_retrive.php">Investor Panel</a></li>
+            <li><a href="Product_retrive.php">Products</a></li>
+            <li><a href="Events.php">Events</a></li>
+            <li><a href="Learn.php">Learn</a></li>
+            <li><a href="login.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="logout.php">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="product-container">
+  <h1>Submit Your Details</h1>
+  <form class="product-form" action="investorsdatabase.php" method="post">
+    <div class="bg">
+      <p style="margin-top: 50px;">Investor Form</p>
+    </div>
+    <div class="bg2">
+      <div class="ul"></div>
+      <p class="t1">Investor Details</p>
+      <div class="bgd">
+        <p class="st1">Profile Photos</p>
+        <input class="stt" type="file" name="p_i" required />
+        <p class="st2">Investor Name</p>
+        <input class="stt2" type="text" name="i_n" required />
+        <p class="st3">Phone Number</p>
+        <input class="stt3" type="number" name="i_p" required />
+        <p class="st4">Area Of Interest</p>
+        <input class="stt4" type="text" name="aoi" required />
+      </div>
+
+      <div class="ul2"></div>
+      <p class="t2">Financial Details</p>
+      <div class="bgd">
+        <p class="st5">Total Amount You Invest</p>
+        <input class="stt5" type="text" name="t_a" required />
+        <p class="st6">GST Number</p>
+        <input class="stt6" type="number" name="g_n" required />
+        <p class="st7">Investing Since</p>
+        <input class="stt7" type="text" name="i_s" required />
+        <p class="st7">Investment Company</p>
+        <input class="stt7" type="text" name="c_i" required />
+      </div>
+
+      <div class="ul3"></div>
+      <p class="t3">Company Details</p>
+      <div class="bgd">
+        <p class="st8">Company name</p>
+        <input class="stt8" type="text" name="c_n" required />
+
+        <p class="st9">Email</p>
+        <input class="stt9" type="email" name="email" required />
+      </div>
+    </div>
+    <button class="button-28" role="button">Submit</button>
+  </form>
+</div>
+</body>
+</html>
