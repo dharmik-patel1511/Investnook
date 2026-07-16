@@ -1,0 +1,40 @@
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Project archives
+*.zip
+*.rar
+*.7z
+
+# Large documentation files kept outside the repository
+Project Report/
+report for project.pdf
+
+# Backup and temporary files
+*.bak
+*.backup
+*.tmp
+*~
